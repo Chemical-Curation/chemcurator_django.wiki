@@ -3,15 +3,30 @@ Develop a user interface and suite of APIs for registering chemical lists and cu
 
 **In Scope**
 - Critical functionality for chemical curation
-   - Registering chemical lists
-   - Curating chemicals (creating/storing compounds, transformation of structural formats, generating Inchi Keys, validating inputs meet structural formatting requirements, system for chemical resolution through defined synonyms including aggregrating the resolution of multiple identifiers into a single score, automated mapping between a source-substance and a generic substance including updating mappings as reference data is updated, document storage for SciFinder reports, integration of graphical editor for drawing chemical structures)
+   - Registering and curating chemical lists
+      - parsing and storing list content
+      - automated mapping (and remapping)
+      - GUI for curator manual mapping support
+   - Structure Management
+      - creating/storing compounds
+      - transformation of structural formats
+      - generating Inchi Keys
+      - integration of graphical editor for drawing chemical structures
+   - Substance Curation
+      - creating/storing generic substances
+      - Storage of names (preferred name, casrns, synonyms (including deleted casrns and other registry numbers like UNII and EINECS)
+      - Curation metadata and versioning
+      - Identifier resolution functions
+      - Form creation
+      - Browsing functionality
+      - Cheminformatics data validation protocols
 - APIs allowing for the above to occur programatically (i.e. outside of UI)
 - Work necessary to mitigate disruption to current users of ChemReg/DSSTox (e.g. interim solutions may need to be developed to avoid disruption of critical work, training on APIs will need to occur)
 
 **Out of Scope**
 - Storage of phys-chem properties
 - Storage of QSAR models and descriptors for modeling
-- Chemical Storage Management
+- Chemical Inventory Management
 
 **Dependencies**  
 All of the below are currently dependent on or will be linked to ChemReg/DSSTox, therefore plans must be put into place to mitigate disruption to these services during the ChemReg transition, to plan for integration of new ChemReg APIs with relevant tools/projects below, and to make alternate plans for storage of data currently stored in DSSTox
