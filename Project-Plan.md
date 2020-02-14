@@ -1,4 +1,4 @@
-**Goal**
+**Goal**  
 Develop a user interface and suite of APIs for registering chemical lists and curating substances, to allow for centralized management of chemicals
 
 **In Scope**
@@ -13,7 +13,7 @@ Develop a user interface and suite of APIs for registering chemical lists and cu
 - Storage of phys-chem properties
 - Storage of QSAR models and descriptors for modeling
 
-**Dependencies**
+**Dependencies**  
 All of the below are currently dependent on or will be linked to ChemReg/DSSTox, therefore plans must be put into place to mitigate disruption to these services during the ChemReg transition, to plan for integration of new ChemReg APIs with relevant tools/projects below, and to make alternate plans for storage of data currently stored in DSSTox
 - Interaction with NCD
 - Integration with CCD through data integration layer
@@ -25,12 +25,12 @@ All of the below are currently dependent on or will be linked to ChemReg/DSSTox,
 - Storage of descriptors used for modeling
 - Current access of researchers to DTXSIDs (PIs will need to alter code to switch from directly accessing DB to using APIs; training of PIs and technical assistance may be needed)
 
-**Epics**
-ChemReg UI
-Compounds API
-Substance API
-Research API
-Resolution API
-Lists API
-Mitigate Service Disruption
+**Epics**  
+ChemReg UI  
+Compounds API  
+Substance API  
+Research API  
+Resolution API  
+Lists API  
+Mitigate Service Disruption  
 Service Cut-over
