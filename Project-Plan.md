@@ -5,7 +5,6 @@ Develop a user interface and suite of APIs for registering chemical lists and cu
 - Critical functionality for chemical curation
    - Registering chemical lists
    - Curating chemicals (creating/storing compounds, transformation of structural formats, generating Inchi Keys, validating inputs meet structural formatting requirements, system for chemical resolution through defined synonyms including aggregrating the resolution of multiple identifiers into a single score, automated mapping between a source-substance and a generic substance including updating mappings as reference data is updated, document storage for SciFinder reports, integration of graphical editor for drawing chemical structures)
-     - creating/storing com
 - APIs allowing for the above to occur programatically (i.e. outside of UI)
 - Work necessary to mitigate disruption to current users of ChemReg/DSSTox (e.g. interim solutions may need to be developed to avoid disruption of critical work, training on APIs will need to occur)
 
