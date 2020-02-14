@@ -12,6 +12,7 @@ Develop a user interface and suite of APIs for registering chemical lists and cu
 **Out of Scope**
 - Storage of phys-chem properties
 - Storage of QSAR models and descriptors for modeling
+- Chemical Storage Management
 
 **Dependencies**  
 All of the below are currently dependent on or will be linked to ChemReg/DSSTox, therefore plans must be put into place to mitigate disruption to these services during the ChemReg transition, to plan for integration of new ChemReg APIs with relevant tools/projects below, and to make alternate plans for storage of data currently stored in DSSTox
