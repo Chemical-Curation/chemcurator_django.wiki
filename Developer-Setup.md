@@ -48,12 +48,7 @@ activate chemreg
 #### 3. Install requirements.
 
 ##### 3.0 - Install pre-requirements.
-If you are on macOS or Linux, you first need library files for `POSTGRESQL binaries`:
-
-macOS (using [Homewbrew](https://brew.sh/))
-```bash
-brew install libpq ??? # Dave or Matt Frost?
-```
+If you are on Linux, you first need library files for `POSTGRESQL binaries`:
 
 Linux (Debian based)
 ```bash
@@ -78,7 +73,7 @@ pip install -r requirements.txt
 
 #### 4. Edit your configuration.
 
-Make a copy of the "template.env" file and name it ".env". Change the lines below to hold the following:
+Make a copy of the "template.env" file and name it ".env". Change the 2 uncommented attributes in `.env` to hold the following:
 * Set `ALLOWED_HOSTS=localhost,0.0.0.0,127.0.0.1`
 * Set `DATABASE_URL=postgres://postgres:postgres@127.0.0.1:5432/chemreg`
 
@@ -88,7 +83,7 @@ Make a copy of the "template.env" file and name it ".env". Change the lines belo
 
 *Note: These may take a while the first time you run them.*
 
-##### On linux you can use these commands, using the `host` network...
+##### On linux/macOS you can use these commands, using the `host` network...
 
 ```bash
 docker run \
@@ -114,7 +109,7 @@ docker run \
     --detach \
     dpage/pgadmin4
 ```
-##### On mac?(not sure if host will work here)/windows you can use these commands, using the network created...
+##### On windows you can use these commands, using the network created...
 
 ```bash
 docker network create --driver=bridge pgnetwork
