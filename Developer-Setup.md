@@ -68,6 +68,8 @@ sudo yum install postgresql-devel
 If you are on Windows, you will likely need the Microsoft Visual C++ 14.0 [build tools](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16)
 * Selecting the C++ libraries from the installer will be sufficient to build the python environment.
 
+![build_tools](https://user-images.githubusercontent.com/7052993/75799083-63a62b00-5d2c-11ea-8b83-976110af880b.PNG)
+
 ##### 3.1 - Install requirements.
 Install the Python requirements from the file w/in the `/chemcurator_django` repository:
 ```bash
