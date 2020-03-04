@@ -8,6 +8,8 @@ Read more about how this application is configured [in the wiki](https://github.
 
 A Dockerfile is placed at the root of this repository. An easy way to use this is via docker-compose. The following docker-compose script will launch an efficient and secure stack to use in production.
 
+The stack includes
+
 -   a `chemcurator_django` instance running the API
     -   exposed at port 8000
     -   8 Gunicorn gevent based processes
@@ -24,18 +26,18 @@ A Dockerfile is placed at the root of this repository. An easy way to use this i
 
 The following variables in the docker-compose script **must** be replaced or set via environment variables in order for the script to work:
 
--   `${ADMIN_BRANCH}`
--   `${ADMIN_DOMAIN}`
--   `${ADMIN_SECRET_KEY}`
--   `${API_BRANCH}`
--   `${API_DOMAIN}`
--   `${API_SECRET_KEY}`
--   `${SPA_DOMAIN}`
--   `${SQL_DATABASE}`
--   `${SQL_HOST}`
--   `${SQL_PASSWORD}`
--   `${SQL_PORT}`
--   `${SQL_USER}`
+-   `${ADMIN_BRANCH}`: the branch (or commit) of chemcurator_django you want to base the admin container on.
+-   `${ADMIN_DOMAIN}`: the domain name the chemcurator_django admin instance will be reached at.
+-   `${ADMIN_SECRET_KEY}`: a long secret to use for the chemcurator_django admin instance.
+-   `${API_BRANCH}`: the branch (or commit) of chemcurator_django you want to base the API container on.
+-   `${API_DOMAIN}`: the domain name the chemcurator_django API container will be reached at.
+-   `${API_SECRET_KEY}`: a long secret to use for the chemcurator_django API instance.
+-   `${SPA_DOMAIN}`: the domain name where a website will make use of the API
+-   `${SQL_DATABASE}`: the PostgreSQL database to use for the application.
+-   `${SQL_HOST}`: the hostname where the PostgreSQL instance runs at.
+-   `${SQL_PASSWORD}`: the password to login to the PostgreSQL instance.
+-   `${SQL_PORT}`: the port of the PostgreSQL instance.
+-   `${SQL_USER}`: the username to login to the PostgreSQL instance.
 
 ### docker-compose.yaml
 
