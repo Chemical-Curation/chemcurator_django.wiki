@@ -60,7 +60,6 @@ services:
             WHITELIST_LOCAL: "false"
         ports:
             - 8000:8000
-
     chemreg-admin:
         build:
             context: https://github.com/Chemical-Curation/chemcurator_django.git#${API_BRANCH}
@@ -78,11 +77,9 @@ services:
             WHITELIST_LOCAL: "false"
         ports:
             - 8001:8000
-
     redis:
         image: redis:5-alpine
         restart: unless-stopped
-
     pgbouncer:
         image: pgbouncer/pgbouncer:1.12.0
         restart: unless-stopped
