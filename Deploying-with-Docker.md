@@ -20,6 +20,7 @@ A Dockerfile is placed at the root of this repository. An easy way to use this i
 -   a pgbouncer instance
     -   private to the Docker network
     -   used to pool connections to a PostgreSQL server
+    -   Each request/response cycle to Django will open/close a database connection. This overhead is significant and especially problematic in an API where many small requests are expected. A connection pool removes this overhead.
 
 The following variables in the docker-compose script **must** be replaced or set via environment variables in order for the script to work:
 
