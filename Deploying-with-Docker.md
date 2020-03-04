@@ -32,7 +32,7 @@ The following variables in the docker-compose script **must** be replaced or set
 -   `${API_BRANCH}`: the branch (or commit) of chemcurator_django you want to base the API container on.
 -   `${API_DOMAIN}`: the domain name the chemcurator_django API container will be reached at.
 -   `${API_SECRET_KEY}`: a long secret to use for the chemcurator_django API instance.
--   `${SPA_DOMAIN}`: the domain name where a website will make use of the API
+-   `${SPA_DOMAIN}`: the domain name where a website will make use of the API.
 -   `${SQL_DATABASE}`: the PostgreSQL database to use for the application.
 -   `${SQL_HOST}`: the hostname where the PostgreSQL instance runs at.
 -   `${SQL_PASSWORD}`: the password to login to the PostgreSQL instance.
