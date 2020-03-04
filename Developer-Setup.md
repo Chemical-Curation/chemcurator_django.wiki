@@ -166,12 +166,11 @@ python manage.py lint
 ```
 *Note: The pre-commit hooks installed above will prevent a commit before this is done if any formatting is needed.*
 
-#### 2. ~Build documentation~
-# **#config.py has yet to be modified.**
+#### 2. Build documentation
 We use the [Google style-guide](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for docstrings. Try to write good docstrings as you write functions.
 
 To build the documentation: 
 ```bash
-cd docs
-make html
+sphinx-apidoc -f -o ./docs/modules chemreg "*/migrations/*"
+sphinx-build docs/ docs/_build/html/
 ```
