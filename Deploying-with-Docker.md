@@ -24,14 +24,13 @@ A Dockerfile is placed at the root of this repository. An easy way to use this i
 The following variables in the docker-compose script **must** be replaced or set via environment variables in order for the script to work:
 
 -   `${ADMIN_BRANCH}`
--   `${SQL_DATABASE}`
+-   `${ADMIN_DOMAIN}`
+-   `${ADMIN_SECRET_KEY}`
+-   `${API_BRANCH}`
+-   `${API_DOMAIN}`
 -   `${API_SECRET_KEY}`
 -   `${SPA_DOMAIN}`
--   `${API_DOMAIN}`
--   `${API_BRANCH}`
 -   `${SQL_DATABASE}`
--   `${ADMIN_SECRET_KEY}`
--   `${ADMIN_DOMAIN}`
 -   `${SQL_HOST}`
 -   `${SQL_PASSWORD}`
 -   `${SQL_PORT}`
