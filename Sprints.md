@@ -1,6 +1,6 @@
 ## Dabih
 Points 45 | Velocity               
-Sprint Goal: Sprint Branch and Phone time
+Sprint Goal: Sprint Branch and Phone time  
 [Retro board]()  
 
 ## Chort
