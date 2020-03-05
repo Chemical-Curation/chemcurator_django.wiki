@@ -4,14 +4,14 @@ Sprint Goal:
 [Retro board]()  
 
 ## Chort
-Points  | Velocity               
+Points 45 | Velocity               
 Sprint Goal:   
 [Retro board]()  
 
 ## Beid
-Points 40 (?) | Velocity               
+Points 40 (?) | Velocity 35               
 Sprint Goal:   
-[Retro board]()  
+[Retro board](https://www.retrospective-dashboard.org/dashboard/178700/f20e298b-a256-4671-8f5d-d2193e5256f3)  
 
 ## Ain
 Points 27 | Velocity 18              
