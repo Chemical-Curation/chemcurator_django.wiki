@@ -1,11 +1,11 @@
 ## Dabih
-Points 45 | Velocity               
-Sprint Goal: Sprint Branch and Phone time  
+Points  | Velocity               
+Sprint Goal:   
 [Retro board]()  
 
 ## Chort
 Points 45 | Velocity 35               
-Sprint Goal:   
+Sprint Goal: Sprint Branch and Phone time  
 [Retro board]()  
 
 ## Beid
