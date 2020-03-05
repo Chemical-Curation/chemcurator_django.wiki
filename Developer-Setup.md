@@ -171,6 +171,6 @@ We use the [Google style-guide](https://sphinxcontrib-napoleon.readthedocs.io/en
 
 To build the documentation: 
 ```bash
-sphinx-apidoc -f -o ./docs/modules chemreg "*/migrations/*"
+sphinx-apidoc -f -o ./docs/chemreg chemreg "*/migrations/*"
 sphinx-build docs/ docs/_build/html/
 ```
