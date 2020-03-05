@@ -1,3 +1,18 @@
+## Dabih
+Points  | Velocity               
+Sprint Goal:   
+[Retro board]()  
+
+## Chort
+Points  | Velocity               
+Sprint Goal:   
+[Retro board]()  
+
+## Beid
+Points 40 (?) | Velocity               
+Sprint Goal:   
+[Retro board]()  
+
 ## Ain
 Points 27 | Velocity 18              
 Sprint Goal:   
