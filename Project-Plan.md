@@ -49,3 +49,8 @@ Resolution API
 Lists API  
 Mitigate Service Disruption  
 Service Cut-over
+
+**Risks**
+Updated 3/5/2020
+- dependency on virtual machines is a risk given potential number of read/writes for the application
+- success of dev ops pipeline
