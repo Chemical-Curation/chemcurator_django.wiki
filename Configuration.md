@@ -91,3 +91,17 @@ The domain name serving a website that uses this API.
 -   production recommendation: `api.chemreg.epa.gov` or other domain
 
 The domain name serving this application.
+
+## `WHITELIST_LOCAL` <sup><sup><sup>[TOC](#table-of-contents)</sup></sup></sup>
+
+-   default: `true`
+-   production recommendation: `false`
+
+Allow 127.0.0.1, localhost, and 0.0.0.0 to access the API via CORS and directly.
+
+## `WEB_CONCURRENCY` <sup><sup><sup>[TOC](#table-of-contents)</sup></sup></sup>
+
+-   default: `1`
+-   production recommendation: `[varies]`
+
+The number of processes the server runs. Each process is capable of running 1,000 [gevent](http://www.gevent.org/) threads.
