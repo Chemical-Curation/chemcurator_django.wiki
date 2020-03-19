@@ -1,5 +1,5 @@
 ## Dabih
-Points  | Velocity               
+Points 34 | Velocity               
 Sprint Goal:   
 [Retro board]()  
 
