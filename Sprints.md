@@ -4,7 +4,7 @@ Sprint Goal:
 [Retro board]()  
 
 ## Chort
-Points 45 | Velocity                
+Points 45 | Velocity 43                
 Sprint Goal: Sprint Branch and Phone time  
 [Retro board]()  
 
