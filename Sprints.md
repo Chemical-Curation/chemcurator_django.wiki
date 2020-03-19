@@ -6,7 +6,7 @@ Sprint Goal:
 ## Chort
 Points 45 | Velocity 43                
 Sprint Goal: Sprint Branch and Phone time  
-[Retro board]()  
+[Retro board](https://www.retrospective-dashboard.org/dashboard/835184/b1c6d3dd-b50a-43a5-a7da-303360c8eb8c)  
 
 ## Beid
 Points 40 (?) | Velocity 35               
