@@ -48,17 +48,6 @@ activate chemreg
 #### 3. Install requirements.
 
 ##### 3.0 - Install pre-requirements.
-If you are on Linux, you first need library files for `POSTGRESQL binaries`:
-
-Linux (Debian based)
-```bash
-sudo apt-get install libpq-dev
-```
-
-Linux (RedHat/Fedora/CentOS based)
-```bash
-sudo yum install postgresql-devel
-```
 
 If you are on Windows, you will likely need the Microsoft Visual C++ 14.0 [build tools](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16)
 * Selecting the C++ libraries from the installer will be sufficient to build the python environment.
