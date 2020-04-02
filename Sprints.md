@@ -6,7 +6,7 @@ Sprint Goal:
 ## Dabih
 Points 34 | Velocity 22               
 Sprint Goal:   
-[Retro board]()  
+[Retro board](https://www.retrospective-dashboard.org/dashboard/889941/4ef65613-0558-4fc7-8279-1c5ae86ed943)  
 
 ## Chort
 Points 45 | Velocity 43                
