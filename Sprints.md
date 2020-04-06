@@ -1,5 +1,5 @@
 ## Eridanus
-Points  | Velocity                
+Points 43 | Velocity                
 Sprint Goal:   
 [Retro board]()  
 
