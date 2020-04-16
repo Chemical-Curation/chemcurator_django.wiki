@@ -6,7 +6,7 @@ Sprint Goal:
 ## Eridanus
 Points 43 | Velocity 28                
 Sprint Goal:   
-[Retro board]()  
+[Retro board](https://www.retrospective-dashboard.org/dashboard/520578/2c25db21-49e6-4de5-a888-637b0aba501d)  
 
 ## Dabih
 Points 34 | Velocity 22               
