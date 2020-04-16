@@ -1,5 +1,10 @@
+## Fornax
+Points  | Velocity                 
+Sprint Goal:   
+[Retro board]()  
+
 ## Eridanus
-Points 43 | Velocity                
+Points 43 | Velocity 28                
 Sprint Goal:   
 [Retro board]()  
 
