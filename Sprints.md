@@ -1,5 +1,5 @@
 ## Fornax
-Points  | Velocity                 
+Points 35 | Velocity                 
 Sprint Goal:   
 [Retro board]()  
 
