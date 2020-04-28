@@ -5,6 +5,7 @@ An easy way to use environment variables is to make a ".env" file at the root of
 # Table of contents
 
 -   [`CACHE_URL`](#cache_url-TOC)
+-   [`COMPOUND_PREFIX`](#compound_prefix-TOC)
 -   [`DATABASE_URL`](#database_url-TOC)
 -   [`DEBUG`](#debug-TOC)
 -   [`SESSION_COOKIE_AGE`](#session_cookie_age-TOC)
@@ -33,6 +34,12 @@ Examples:
 -   Memcached (C driver): `memcache://`
 -   Memcached (Python driver): `pymemcache://`
 -   Redis: `redis://`
+
+## `COMPOUND_PREFIX` <sup><sup><sup>[TOC](#table-of-contents)</sup></sup></sup>
+
+-   default: `DTX`
+
+The prefix to place in the CID. Defaults to "DTX".
 
 ## `DATABASE_URL` <sup><sup><sup>[TOC](#table-of-contents)</sup></sup></sup>
 
