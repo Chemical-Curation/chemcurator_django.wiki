@@ -6,7 +6,7 @@ Sprint Goal:
 ## Fornax
 Points 35 | Velocity 15                 
 Sprint Goal:   
-[Retro board]()  
+[Retro board](https://www.retrospective-dashboard.org/dashboard/236237/f8f7db7e-f690-4a14-bc67-947f587215f4)  
 
 ## Eridanus
 Points 43 | Velocity 28                
