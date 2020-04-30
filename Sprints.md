@@ -1,5 +1,10 @@
+## Ginan
+Points  | Velocity                  
+Sprint Goal:   
+[Retro board]()  
+
 ## Fornax
-Points 35 | Velocity                 
+Points 35 | Velocity 15                 
 Sprint Goal:   
 [Retro board]()  
 
