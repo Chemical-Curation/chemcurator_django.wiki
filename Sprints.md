@@ -1,3 +1,8 @@
+## Hamal
+Points   | Velocity                   
+Sprint Goal:   
+[Retro board]()  
+
 ## Ginan
 Points 29  | Velocity 16                  
 Sprint Goal:   
