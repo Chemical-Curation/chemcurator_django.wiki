@@ -6,7 +6,7 @@ Sprint Goal:
 ## Ginan
 Points 29  | Velocity 16                  
 Sprint Goal:   
-[Retro board]()  
+[Retro board](https://www.retrospective-dashboard.org/dashboard/698591/78bb5674-6bb8-445b-aa41-92660526a76d)  
 
 ## Fornax
 Points 35 | Velocity 15                 
