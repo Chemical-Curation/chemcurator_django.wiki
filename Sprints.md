@@ -1,5 +1,5 @@
 ## Ginan
-Points 29  | Velocity                  
+Points 29  | Velocity 16                  
 Sprint Goal:   
 [Retro board]()  
 
