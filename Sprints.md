@@ -1,5 +1,5 @@
 ## Hamal
-Points 32  | Velocity                   
+Points 32  | Velocity 14                   
 Sprint Goal: Start sprint close/deployment process earlier   
 [Retro board](https://www.retrospective-dashboard.org/dashboard/769046/66bef2cb-a6bf-4936-a8a9-666a1350ced3)  
 
