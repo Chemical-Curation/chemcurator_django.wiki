@@ -1,3 +1,8 @@
+## Iris
+Points 54  | Velocity                    
+Sprint Goal: 
+[Retro board]()  
+
 ## Hamal
 Points 32  | Velocity 14                   
 Sprint Goal: Start sprint close/deployment process earlier   
