@@ -1,5 +1,5 @@
 ## Iris
-Points 54  | Velocity                    
+Points 54  | Velocity 24                    
 Sprint Goal: 
 [Retro board]()  
 
