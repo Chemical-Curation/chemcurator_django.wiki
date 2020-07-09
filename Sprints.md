@@ -1,3 +1,13 @@
+## Kaus Borealis
+Points   | Velocity 7                    
+Sprint Goal: 
+[Retro board]()  
+
+## Jishui
+Points   | Velocity 5                    
+Sprint Goal: 
+[Retro board]()  
+
 ## Iris
 Points 54  | Velocity 24                    
 Sprint Goal: 
