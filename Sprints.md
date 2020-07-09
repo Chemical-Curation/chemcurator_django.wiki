@@ -1,7 +1,12 @@
+## Lich
+Points   | Velocity                     
+Sprint Goal: 
+[Retro board]()
+
 ## Kaus Borealis
 Points   | Velocity 7                    
 Sprint Goal: 
-[Retro board]()  
+[Retro board](https://www.retrospective-dashboard.org/dashboard/845707/e3d9d72f-d53c-488d-8d20-998a9d9ca758)  
 
 ## Jishui
 Points   | Velocity 5                    
