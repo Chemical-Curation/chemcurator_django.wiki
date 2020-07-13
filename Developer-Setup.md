@@ -76,7 +76,6 @@ Make a copy of the "template.env" file and name it ".env". Change the 2 uncommen
 
 ```bash
 docker run \
-    --publish 5432:5432 \
     --volume=postgresql:/var/lib/postgres/data \
     -e POSTGRES_USER=postgres \
     -e POSTGRES_PASSWORD=postgres \
@@ -89,10 +88,10 @@ docker run \
 
 ```bash
 docker run \
-    --publish 5047:80 \
     --volume=pgadmin4:/var/lib/pgadmin \
     -e "PGADMIN_DEFAULT_EMAIL=dev@epa.gov" \
     -e "PGADMIN_DEFAULT_PASSWORD=postgres" \
+    -e "PGADMIN_LISTEN_PORT=5047" \
     --name=pgadmin4 \
     --network=host \
     --detach \
