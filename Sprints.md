@@ -1,6 +1,6 @@
 ## Lich
-Points   | Velocity                     
-Sprint Goal: 
+Points 46  | Velocity                     
+Sprint Goal:   
 [Retro board]()
 
 ## Kaus Borealis
