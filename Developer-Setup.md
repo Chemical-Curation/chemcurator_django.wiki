@@ -126,8 +126,14 @@ python manage.py migrate
 ```
 *Note: The variable `URL_CONF` variable in the .env file can be set to show `admin` or `api` urls. Be sure to set it appropriately before starting up the runserver.*
 
+For example, to run the API on port 8000 and the admin application on 8001:
+
 ```bash
-python manage.py runserver
+python manage.py runserver 8000
+```
+(macOS syntax)
+```bash
+URL_CONF=admin python manage.py runserver 8001
 ```
 #### 8. Inspect.
 
