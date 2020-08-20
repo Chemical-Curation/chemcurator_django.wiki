@@ -1,7 +1,27 @@
+## Phoenix
+Points   | Velocity                      
+Sprint Goal:   
+[Retro board]()
+
+## Orion
+Points   | Velocity                      
+Sprint Goal:   
+[Retro board]()
+
+## Nash
+Points   | Velocity 50                     
+Sprint Goal:   
+[Retro board]()
+
+## Mago
+Points   | Velocity 62                     
+Sprint Goal:   
+[Retro board](https://www.retrospective-dashboard.org/dashboard/850126/0799c184-5141-405e-8a17-4868627256d4)
+
 ## Lich
 Points 46  | Velocity                     
 Sprint Goal:   
-[Retro board]()
+[Retro board](https://www.retrospective-dashboard.org/dashboard/673877/6b6cec8c-da8a-4a0d-8c3a-8181d30110f2)
 
 ## Kaus Borealis
 Points   | Velocity 7                    
