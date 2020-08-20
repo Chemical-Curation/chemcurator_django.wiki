@@ -11,7 +11,7 @@ Sprint Goal:
 ## Nash
 Points   | Velocity 50                     
 Sprint Goal:   
-[Retro board]()
+[Retro board](https://www.retrospective-dashboard.org/dashboard/521971/d4e8eef4-458b-4d2a-ae75-c9f4786fb1e4)
 
 ## Mago
 Points   | Velocity 62                     
