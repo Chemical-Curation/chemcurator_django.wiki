@@ -138,12 +138,12 @@ URL_CONF=admin python manage.py runserver 8001
 #### 8. Inspect.
 
 You can now go to your browser and visit `http://127.0.0.1:8000/` to see what the runserver is serving. And for to inspect the DB with the PGAdmin4 container visit `http://localhost:5047/` and when prompted to sign in use the variables entered above when starting the container which are:
-* Email Address : dev@epa.gov
-* Password : postgres
+* Email Address : `dev@epa.gov`
+* Password : `postgres`
 You can then right-click on "Servers" on the left and then provide a name in the "General" tab and then use the credentials used in the docker container
-* Host : postgresql
-* Username : postgres
-* Password : postgres
+* Host : if using host network `localhost` ; if using pgnetwork `postgresql`
+* Username : `postgres`
+* Password : `postgres`
 
 ![create_db_server](https://user-images.githubusercontent.com/7052993/75771757-76eed180-5cff-11ea-9d93-effa863e2c7a.png)
 
