@@ -10,7 +10,7 @@ Sprint Goal:
 
 ## Quentin
 Points   | Velocity                      
-Sprint Goal: 
+Sprint Goal:   
 [Retro board]()
 
 ## Phoenix
