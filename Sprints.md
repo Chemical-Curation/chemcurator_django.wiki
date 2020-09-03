@@ -1,3 +1,18 @@
+## Sarin
+Points   | Velocity                      
+Sprint Goal:    
+[Retro board]()
+
+## Rigel
+Points   | Velocity                      
+Sprint Goal:    
+[Retro board]()
+
+## Quentin
+Points   | Velocity                      
+Sprint Goal: 
+[Retro board]()
+
 ## Phoenix
 Points   | Velocity                      
 Sprint Goal: Be more mindful of tickets which are dependent on each other; utilize the 'dependency' functionality in ZenHub to 'block' tickets   
