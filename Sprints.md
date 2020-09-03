@@ -1,6 +1,6 @@
 ## Phoenix
 Points   | Velocity                      
-Sprint Goal:   
+Sprint Goal: Be more mindful of tickets which are dependent on each other; utilize the 'dependency' functionality in ZenHub to 'block' tickets   
 [Retro board]()
 
 ## Orion
