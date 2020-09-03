@@ -4,9 +4,9 @@ Sprint Goal:
 [Retro board]()
 
 ## Orion
-Points   | Velocity                      
+Points   | Velocity 32                      
 Sprint Goal:   
-[Retro board]()
+[Retro board](https://www.retrospective-dashboard.org/dashboard/594660/575c5095-efea-4945-bbcb-4cf0ea194f83)
 
 ## Nash
 Points   | Velocity 50                     
