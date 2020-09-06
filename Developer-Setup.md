@@ -62,8 +62,7 @@ pip install -r requirements.txt
 
 #### 4. Edit your configuration.
 
-Make a copy of the "template.env" file and name it ".env". Change the 2 uncommented attributes in `.env` to hold the following:
-* Set `ALLOWED_HOSTS=localhost,0.0.0.0,127.0.0.1`
+Make a copy of the "template.env" file and name it ".env". Change the uncommented attribute in `.env` to hold the following:
 * Set `DATABASE_URL=postgres://postgres:postgres@127.0.0.1:5432/chemreg`
 
 *Note: A line in your .env preceded by "#" will be ignored.*
