@@ -134,6 +134,12 @@ python manage.py runserver 8000
 ```bash
 URL_CONF=admin python manage.py runserver 8001
 ```
+
+(Windows syntax)
+```bash
+set URL_CONF=admin
+python manage.py runserver 8001
+```
 #### 8. Inspect.
 
 You can now go to your browser and visit `http://127.0.0.1:8000/` to see what the runserver is serving. And for to inspect the DB with the PGAdmin4 container visit `http://localhost:5047/` and when prompted to sign in use the variables entered above when starting the container which are:
