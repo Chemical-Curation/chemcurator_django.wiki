@@ -138,7 +138,7 @@ URL_CONF=admin python manage.py runserver 8001
 (Windows syntax)
 ```bash
 set URL_CONF=admin 
-``
+```
 or 
 ```
 $env:URL_CONF = 'admin'
