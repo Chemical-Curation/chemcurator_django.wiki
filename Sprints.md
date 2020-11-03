@@ -1,7 +1,7 @@
 ## Sarin
 Points   | Velocity                      
 Sprint Goal:    
-[Retro board]()
+[Retro board](https://www.retrospective-dashboard.org/dashboard/781869/12fb94e5-dc0f-4b20-a462-89a9df8742ae)
 
 ## Rigel
 Points   | Velocity                      
