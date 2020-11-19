@@ -8,6 +8,7 @@ An easy way to use environment variables is to make a ".env" file at the root of
 -   [`COMPOUND_PREFIX`](#compound_prefix-TOC)
 -   [`DATABASE_URL`](#database_url-TOC)
 -   [`DEBUG`](#debug-TOC)
+-   [`RESOLUTION_URL`](#resolution_url-TOC)
 -   [`SESSION_COOKIE_AGE`](#session_cookie_age-TOC)
 -   [`SECRET_KEY`](#secret_key-TOC)
 -   [`URL_CONF`](#url_conf-TOC)
@@ -63,6 +64,13 @@ Examples:
 -   production recommendation: `false`
 
 A string representing a boolean to control Django's debugging mode. Read more about this setting in the [Django documentation](https://docs.djangoproject.com/en/3.0/ref/settings/#debug). Debugging turned on is **not** suitable for production.
+
+## `RESOLUTION_URL` <sup><sup><sup>[TOC](#table-of-contents)</sup></sup></sup>
+
+-   default: `[empty string]`
+-   production recommendation: `http://127.0.0.1:5000` 
+
+The necessary URL for serving the Resolver.
 
 ## `SESSION_COOKIE_AGE` <sup><sup><sup>[TOC](#table-of-contents)</sup></sup></sup>
 
