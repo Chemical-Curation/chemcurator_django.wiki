@@ -61,7 +61,7 @@ services:
             WHITELIST_CORS: ${SPA_DOMAIN}
             WHITELIST_HOST: ${API_DOMAIN}
             WHITELIST_LOCAL: "false"
-            RESOLUTION_URL= https://point.to.resolver.url
+            RESOLUTION_URL: https://point.to.resolver.url
         ports:
             - 8000:8000
     chemreg-admin:
@@ -79,7 +79,7 @@ services:
             WEB_CONCURRENCY: 2
             WHITELIST_HOST: ${ADMIN_DOMAIN}
             WHITELIST_LOCAL: "false"
-            RESOLUTION_URL= https://point.to.resolver.url
+            RESOLUTION_URL: https://point.to.resolver.url
         ports:
             - 8001:8000
     redis:
