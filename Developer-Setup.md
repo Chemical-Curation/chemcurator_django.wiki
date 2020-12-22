@@ -7,7 +7,7 @@ You'll need the following software installed on your machine to begin developmen
 * [Python 3.8](https://www.python.org/downloads/) or [Conda](https://www.anaconda.com/distribution/#download-section)
 * [Git](https://git-scm.com/downloads)
 * [Docker](https://docs.docker.com/get-docker/)
-* [docker-compose](https://docs.docker.com/compose/install/)
+* [docker-compose](https://docs.docker.com/compose/install/) (see [Deploying with Docker page](https://github.com/Chemical-Curation/chemcurator_django/wiki/Deploying-with-Docker))
 
 # Running chemreg
 
