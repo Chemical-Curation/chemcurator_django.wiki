@@ -71,7 +71,7 @@ Make a copy of the "template.env" file and name it ".env". Change the uncommente
 
 *Note: These may take a while the first time you run them.*
 
-##### On linux/macOS you can use these commands, using the `host` network...
+##### On linux/macOS you can use these commands, using the `chemcurator_default` network...
 
 ```bash
 docker run \
