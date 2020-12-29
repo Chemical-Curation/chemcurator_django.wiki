@@ -80,7 +80,7 @@ docker run \
     -e POSTGRES_PASSWORD=postgres \
     -e POSTGRES_DB=chemreg \
     --name=postgresql \
-    --network=host \
+    --network=chemcurator_default \
     --detach \
     postgres:12.1
 ```
