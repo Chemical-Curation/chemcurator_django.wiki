@@ -107,6 +107,11 @@ To get around this, containers on a different network will need to be referred t
 
 
 ### To find your `RESOLVER_URL` for docker deployments,
-1. Build your resolver container.  Verify it's working by navigating to http://127.0.0.1:5000/swagger-ui where `5000` is your resolver_web port number.
+1. Build your resolver docker-compose using the docker-compose commands. Verify it's working and publicly available by navigating to http://127.0.0.1:5000/swagger-ui where `5000` is your resolver_web port number.
+```
+docked-compose build
+docker-compose up
+```
+
 2. List your docker bridge networks.  This can be done by using the command `docker network ls`.  Locate the network your container belongs to.  In our case this will be **resolver_default**
 3. Inspect the network.  This can be done using the command `docker network inspect resolver_default`.  From here we find the container's `IPv4Address`.  This will be the IP address that containers on other networks will refer to this pod by.
