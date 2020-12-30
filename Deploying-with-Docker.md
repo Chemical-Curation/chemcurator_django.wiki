@@ -106,7 +106,7 @@ With the introduction of [resolver](https://github.com/Chemical-Curation/resolve
 To get around this, containers on a different network will need to be referred to by their external container IP address. For instance, to find the resolver_web container's IP address
 
 
-### To find your `RESOLVER_URL` for docker deployments,
+### To find your `RESOLVER_URL` for docker deployments
 1. Build your resolver docker-compose using the docker-compose commands. Verify it's working and publicly available by navigating to http://127.0.0.1:5000/swagger-ui where `5000` is your resolver_web port number.
 ```
 docked-compose build
