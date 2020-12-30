@@ -92,7 +92,7 @@ docker run \
     -e "PGADMIN_DEFAULT_PASSWORD=postgres" \
     -e "PGADMIN_LISTEN_PORT=5047" \
     --name=pgadmin4 \
-    --network=host \
+    --network=chemcurator_default \
     --detach \
     dpage/pgadmin4
 ```
