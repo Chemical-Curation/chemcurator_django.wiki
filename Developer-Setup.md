@@ -81,6 +81,7 @@ docker run \
     -e POSTGRES_DB=chemreg \
     --name=postgresql \
     --network=chemcurator_default \
+    --publish "5432:5432" \
     --detach \
     postgres:12.1
 ```
@@ -93,9 +94,12 @@ docker run \
     -e "PGADMIN_LISTEN_PORT=5047" \
     --name=pgadmin4 \
     --network=chemcurator_default \
+    --publish="5432:5432" \
     --detach \
     dpage/pgadmin4
 ```
+> Note: When adding a server to pgadmin4, use the postgres container name `postgresql` instead of `localhost`
+
 ##### On windows you can use these commands, using the network created...
 
 ```bash
