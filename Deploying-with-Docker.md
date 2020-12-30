@@ -47,44 +47,47 @@ version: "3.1"
 services:
     chemreg-api:
         build:
-            context: https://github.com/Chemical-Curation/chemcurator_django.git#${ADMIN_BRANCH}
+            context: https://github.com/Chemical-Curation/chemcurator_django.git#${API_BRANCH}
         image: chemreg-django
         restart: unless-stopped
+        env_file:
+          - .env
         environment:
             CACHE_URL: redis://redis:6379/0
             DATABASE_URL: postgres://pgbouncer:5432/${SQL_DATABASE}
-            DEBUG: "false"
             SECRET_KEY: ${API_SECRET_KEY}
-            SESSION_COOKIE_AGE: 900
             URL_CONF: api
             WEB_CONCURRENCY: 8
             WHITELIST_CORS: ${SPA_DOMAIN}
             WHITELIST_HOST: ${API_DOMAIN}
-            WHITELIST_LOCAL: "false"
-            RESOLUTION_URL: https://point.to.resolver.url
         ports:
             - 8000:8000
+        depends_on:
+          - pgbouncer
+
     chemreg-admin:
         build:
-            context: https://github.com/Chemical-Curation/chemcurator_django.git#${API_BRANCH}
+            context: https://github.com/Chemical-Curation/chemcurator_django.git#${ADMIN_BRANCH}
         image: chemreg-django
         restart: unless-stopped
+        env_file:
+          - .env
         environment:
             CACHE_URL: redis://redis:6379/1
             DATABASE_URL: postgres://pgbouncer:5432/${SQL_DATABASE}
-            DEBUG: "false"
             SECRET_KEY: ${ADMIN_SECRET_KEY}
-            SESSION_COOKIE_AGE: 900
             URL_CONF: admin
             WEB_CONCURRENCY: 2
             WHITELIST_HOST: ${ADMIN_DOMAIN}
-            WHITELIST_LOCAL: "false"
-            RESOLUTION_URL: https://point.to.resolver.url
         ports:
             - 8001:8000
+        depends_on:
+          - pgbouncer
+
     redis:
         image: redis:5-alpine
         restart: unless-stopped
+
     pgbouncer:
         image: pgbouncer/pgbouncer:1.12.0
         restart: unless-stopped
@@ -95,3 +98,15 @@ services:
             DATABASES_USER: ${SQL_USER}
             PGBOUNCER_LISTEN_PORT: 5432
 ```
+
+## Docker Cross Network Communications (Developer Setup)
+
+With the introduction of [resolver](https://github.com/Chemical-Curation/resolver), we now have two networks of docker containers that are expected to run on different servers.  Communication between docker containers on different docker networks on the same machine can be a little tricky.  The docker network design intentionally prevents this from happening to help enforce encapsulation.  However many developers will be working with a single machine, and without the help of an orchestration software like Kubernetes.
+
+To get around this, containers on a different network will need to be referred to by their external container IP address. For instance, to find the resolver_web container's IP address
+
+
+### To find your `RESOLVER_URL` for docker deployments,
+1. Build your resolver container.  Verify it's working by navigating to http://127.0.0.1:5000/swagger-ui where `5000` is your resolver_web port number.
+2. List your docker bridge networks.  This can be done by using the command `docker network ls`.  Locate the network your container belongs to.  In our case this will be **resolver_default**
+3. Inspect the network.  This can be done using the command `docker network inspect resolver_default`.  From here we find the container's `IPv4Address`.  This will be the IP address that containers on other networks will refer to this pod by.
