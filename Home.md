@@ -8,7 +8,7 @@ This is a summary of the connected pieces of the Chemreg 2.0 data system. Topics
 
 This is an overview of critical decisions related to design and architecture that the team made throughout the project. Decisions to record here include the service-based architecture, the use of the JSON:API specification, and the use of PostgreSQL for the free-text search in the resolver. 
 
-## User guide
+## [User guide](https://github.com/Chemical-Curation/chemcurator_django/wiki/ChemReg-2.0-User-Guide)
 
 This describes how to operate the user-facing web interface. The Chemcurator and Resolver APIs are both documented per the JSON:API spec.
 
