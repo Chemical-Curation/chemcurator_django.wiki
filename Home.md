@@ -1,6 +1,6 @@
 # Documentation Plan
 
-## System overview
+## [System overview](https://github.com/Chemical-Curation/chemcurator_django/wiki/System-Overview)
 
 This is a summary of the connected pieces of the Chemreg 2.0 data system. Topics include the Chemcurator Django REST API and data store, the VueJS front end, the Resolver API and data store, and the Marvin and Ketcher UI components. 
 
