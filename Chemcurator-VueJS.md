@@ -14,3 +14,17 @@ Stub
 ### Substances
 
 Displays Substance and Compound Structure data using [MarvinJS](https://chemaxon.com/products/marvin-js) and [Ketcher](https://lifescience.opensource.epam.com/ketcher/).
+
+Substance data and the associated compound structure are displayed at the top of this page.
+
+**Substance Saving** - The substance form to the left side of the Chemical Editors is responsible for saving and updating substances.  Edits to a new form will save a new substance and mint an new Substance ID or SID, typically in the form of `DTXSIDx0xxxxxxx`. Edits to an existing form will update the loaded substance with the modified data.  When saving the substance will attempt to save with the loaded compound.  If no compound is currently loaded (the Record Compound ID field is blank) then the substance will be saved without a compound.
+
+**Compound Structure Saving** - If the compound is considered "defined", then Ketcher will render the structure.  If the structure is considered "ill-defined", then MarvinJS will render the structure.  Structures must be saved using the "Save Compound" button and upon saving will be registered with a Compound ID or CID, typically in the form of `DTXCIDx0xxxxxxx`.  At this point the compound can be associated with the new or loaded substance on pressing "Save Substance".
+
+**Synonyms** - Synonyms are alternative names for the loaded substance and are located below the Substance editor.  The table is rendered using [ag-Grid](https://www.ag-grid.com/).  Adding new rows can be done with the _**TODO:**_
+
+### Vocabularies - Admin only
+
+Shows tables for controlled vocabularies.
+
+Controlled vocabularies are any complex attribute that could be connected to a resource.  This page is designed so all of these attributes can be viewed in one place.
