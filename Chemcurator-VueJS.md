@@ -9,7 +9,7 @@ The VueJS app has the following pages
 
 ### Lists
 
-Stub
+Displays Lists on a table.  Each row should be clickable to allow for a detailed view.
 
 ### Substances
 
@@ -21,7 +21,12 @@ Substance data and the associated compound structure are displayed at the top of
 
 **Compound Structure Saving** - If the compound is considered "defined", then Ketcher will render the structure.  If the structure is considered "ill-defined", then MarvinJS will render the structure.  Structures must be saved using the "Save Compound" button and upon saving will be registered with a Compound ID or CID, typically in the form of `DTXCIDx0xxxxxxx`.  At this point the compound can be associated with the new or loaded substance on pressing "Save Substance".
 
-**Synonyms** - Synonyms are alternative names for the loaded substance and are located below the Substance editor.  The table is rendered using [ag-Grid](https://www.ag-grid.com/).  Adding new rows can be done with the _**TODO:**_
+**Synonyms** - Synonyms are alternative names for the loaded substance and are located below the Substance editor.  The table is rendered using [ag-Grid](https://www.ag-grid.com/).  Authenticated users are allowed to adding, update, and delete synonyms using the this table.  Synonyms may be added in bulk with a new line separated list for the synonym identifiers.
+
+**Substance Relationships** - Substance Relationships show how the loaded substance is related to other substances.  The table is rendered using [ag-Grid](https://www.ag-grid.com/).  Authenticated users are allowed to adding, update, and delete relationships using the this table.
+
+**Lists** - Lists show how the loaded substance is linked to lists and records.  The table is rendered using [ag-Grid](https://www.ag-grid.com/).
+
 
 ### Vocabularies - Admin only
 
