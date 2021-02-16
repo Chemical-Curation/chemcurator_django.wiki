@@ -66,10 +66,10 @@ CSS package specifically designed to work with vue.
 
 JS library with helpful functions.
 
-### Cypress ([link](https://www.cypress.io/)
+### Cypress ([link](https://www.cypress.io/))
 
 Simulates a chrome browser for true e2e testing as well as front end functional testing.  Requires a seeded backend server to test against.
 
-### Jest ([link](https://jestjs.io/)
+### Jest ([link](https://jestjs.io/))
 
 Used for unit testing.
