@@ -179,8 +179,10 @@ python manage.py lint
 #### 2. Build documentation
 We use the [Google style-guide](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for docstrings. Try to write good docstrings as you write functions.
 
+The `sphinx-autoapi` package automatically crawls the source code and outputs the docs. 
+
 To build the documentation: 
 ```bash
-sphinx-apidoc -f -o ./docs/chemreg chemreg "*/migrations/*"
-sphinx-build docs/ docs/_build/html/
+cd docs/
+sphinx-build -b html . _build
 ```
