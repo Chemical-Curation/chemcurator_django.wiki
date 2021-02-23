@@ -1,4 +1,4 @@
-# Documentation Plan
+# ChemReg 2.0 System Documentation
 
 ## [System overview](https://github.com/Chemical-Curation/chemcurator_django/wiki/System-Overview)
 
