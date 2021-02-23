@@ -11,3 +11,5 @@
 ## VueJS User Interface
 
 ### Resolver
+
+[Resolver developer setup](https://github.com/Chemical-Curation/chemcurator_django/wiki/Resolver-Developer-Setup)
