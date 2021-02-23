@@ -12,6 +12,8 @@ This is an overview of critical decisions related to design and architecture tha
 
 This describes how to operate the user-facing web interface. The Chemcurator and Resolver APIs are both documented per the JSON:API spec.
 
-## Operations guide
+## Operations guides
 
-The existing repository wikis already include instructions for building and running the containerized development environments.
+The existing repository wikis include instructions for building and running the containerized development environments.
+
+
