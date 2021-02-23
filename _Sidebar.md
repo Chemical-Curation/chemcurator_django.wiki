@@ -1,7 +1,13 @@
-ChemReg 2.0 Documentation
+# ChemReg 2.0 Documentation
 
-REST API
+[System overview](https://github.com/Chemical-Curation/chemcurator_django/wiki/System-Overview)
 
-VueJS User Interface
+[Design decisions](https://github.com/Chemical-Curation/chemcurator_django/wiki/Design-Decisions)
 
-Resolver
+[User guide](https://github.com/Chemical-Curation/chemcurator_django/wiki/ChemReg-2.0-User-Guide)
+
+## REST API
+
+## VueJS User Interface
+
+### Resolver
