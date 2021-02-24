@@ -6,6 +6,8 @@
 
 [User guide](https://github.com/Chemical-Curation/chemcurator_django/wiki/ChemReg-2.0-User-Guide)
 
+[Project plan](https://github.com/Chemical-Curation/chemcurator_django/wiki/Project-Plan)
+
 ## REST API
 
 [Configuration](https://github.com/Chemical-Curation/chemcurator_django/wiki/Configuration)
