@@ -6,8 +6,6 @@
 
 [User guide](https://github.com/Chemical-Curation/chemcurator_django/wiki/ChemReg-2.0-User-Guide)
 
-## REST API
-
 ## VueJS User Interface
 
 [VueJS operations guide](https://github.com/Chemical-Curation/chemcurator_django/wiki/Chemcurator-VueJS)
