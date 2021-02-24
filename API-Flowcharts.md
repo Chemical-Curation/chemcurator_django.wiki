@@ -1,4 +1,0 @@
-## ChemReg API
-
-
-## Resolver API
