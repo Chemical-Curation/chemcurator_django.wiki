@@ -6,7 +6,11 @@
 
 [User guide](https://github.com/Chemical-Curation/chemcurator_django/wiki/ChemReg-2.0-User-Guide)
 
-[REST API configuration](https://github.com/Chemical-Curation/chemcurator_django/wiki/Configuration)
+## REST API
+
+[Configuration](https://github.com/Chemical-Curation/chemcurator_django/wiki/Configuration)
+
+[Deploying with Docker](https://github.com/Chemical-Curation/chemcurator_django/wiki/Deploying-with-Docker)
 
 ## VueJS User Interface
 
