@@ -3,6 +3,8 @@ The ChemReg 2.0 prototype system has three core components: an API server built 
 ## ChemReg 2.0 API
 The Chemcurator API is a Django REST Framework service with a PostgreSQL database providing model persistence. Compounds, Substances, and Lists are published as serialized resources, and custom serializers and controlled vocabularies ensure the validity of the resources' descriptive attributes. The API is compliant with the [JSON:API](https://jsonapi.org/) standard. All of the CRUD functions of the API enforce business logic through the Dajngo REST Framework's serializer objects. 
 
+`LINKS TO FLOWCHART PDFS GO HERE`
+
 ## ChemReg 2.0 Front End
 The user interface was designed in VueJS and depends upon the ChemReg API and Resolver API for its data. Users can draw and edit defined and ill-defined chemical compounds with the [Ketcher](https://github.com/Chemical-Curation/chemcurator_vuejs/wiki/Ketcher) and [Marvin JS](https://github.com/Chemical-Curation/chemcurator_vuejs/wiki/Marvin-JS) tools, respectively. 
 
