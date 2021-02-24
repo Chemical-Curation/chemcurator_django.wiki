@@ -11,9 +11,3 @@
 ## VueJS User Interface
 
 [VueJS operations guide](https://github.com/Chemical-Curation/chemcurator_django/wiki/Chemcurator-VueJS)
-
-[VueJS developer setup](https://github.com/Chemical-Curation/chemcurator_django/wiki/VueJS-Developer-Setup)
-
-### Resolver
-
-[Resolver developer setup](https://github.com/Chemical-Curation/chemcurator_django/wiki/Resolver-Developer-Setup)
